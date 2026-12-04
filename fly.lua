@@ -1,8 +1,3 @@
---=====================================================================
---  MENÚ DE VUELO ESTILO SUPERMAN  ·  DELTA EXECUTOR
---  Ejecuta con Execute. Se reengancha solo al respawnear.
---  >>> REEMPLAZA los IDs de MODES si quieres animaciones reales.
---=====================================================================
 
 if not game:IsLoaded() then game.Loaded:Wait() end
 
